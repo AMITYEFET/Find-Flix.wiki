@@ -1,4 +1,4 @@
-# To get The AI Features powered by Gemini, you have to get a Gemini API Key.
+**To get The AI Features powered by Gemini, you have to get a Gemini API Key.**
 1. Go to Google AI Studio 
 
 2. Log in to your Google Account 
@@ -13,3 +13,6 @@
 
 7. Paste your Gemini API key in the 
 Advanced settings In Find-Flix.
+
+# Now you can start using the AI Features powered by Gemini In Find-Flix!
+**Remember that like everyone, AI is not perfect - And the results may be wrong.**
