@@ -14,5 +14,6 @@
 7. Paste your Gemini API key in the 
 Advanced settings In Find-Flix.
 
-# Now you can start using the AI Features powered by Gemini In Find-Flix!
-**Remember that like everyone, AI is not perfect - And the results may be wrong.**
+**Now you can start using the AI Features powered by Gemini In Find-Flix!**
+Remember that like everyone, AI is not perfect - And the results may be wrong.
+# That's It! Enjoy! 👊
